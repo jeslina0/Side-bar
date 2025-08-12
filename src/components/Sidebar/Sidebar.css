@@ -1,0 +1,69 @@
+/* Sidebar.css */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: -250px;
+  height: 100%;
+  width: 250px;
+  background-color: #1e1e1e;
+  color: white;
+  padding: 1rem;
+  transition: left 0.3s ease;
+  z-index: 1000;
+  overflow-y: auto;
+}
+
+.sidebar.open {
+  left: 0;
+}
+
+.sidebar h3 {
+  margin-bottom: 1rem;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 0.5rem 0;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.sidebar li:hover {
+  background-color: #333;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+  padding: 0;
+  display: block;
+}
+
+/* Hide sidebar and show hamburger only on small screens */
+@media (min-width: 768px) {
+  .sidebar {
+    left: 0;
+    position: relative;
+    height: auto;
+    width: 250px;
+    transition: none;
+  }
+
+  .close-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: none;
+  }
+}
